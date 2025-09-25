@@ -9,6 +9,7 @@ This is a simple Git exercise
 ```
 git status
 ```
+Retrieves the status of the repository
 
 ```
 git init
@@ -18,3 +19,8 @@ git init
 git add .
 ```
 . means all changed files
+
+
+```
+git commit -m "relevant message"
+```
